@@ -1,0 +1,98 @@
+# =========================
+# Python
+# =========================
+
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+
+
+# =========================
+# Environment / Secrets
+# =========================
+
+.env
+.env.*
+!.env.example
+
+
+# =========================
+# Database / Local Data
+# =========================
+
+*.db
+*.sqlite
+*.sqlite3
+
+backend/data/
+backend/uploads/
+backend/audio/
+backend/temp/
+backend/tmp/
+backend/*.onnx
+backend/*.json
+backend/tests
+backend/api/routes/health.py
+
+
+# =========================
+# Node / Frontend
+# =========================
+
+node_modules/
+frontend/node_modules/
+
+frontend/dist/
+frontend/build/
+frontend/.vite/
+
+
+# =========================
+# Logs
+# =========================
+
+*.log
+logs/
+
+
+# =========================
+# IDE / Editors
+# =========================
+
+.vscode/
+.idea/
+
+
+# =========================
+# OS
+# =========================
+
+.DS_Store
+Thumbs.db
+
+
+# =========================
+# Generated / Cache Files
+# =========================
+
+.cache/
+tmp/
+temp/
+
+# =========================
+# Docker
+# =========================
+
+Dockerfile
+docker-compose.yml
