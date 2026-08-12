@@ -4,7 +4,7 @@ from pathlib import Path
 from fastapi import FastAPI
 from fastapi.middleware.cors import CORSMiddleware
 
-from app.api.routes import health, interview, job_description, report, resume, speech
+from app.api.routes import interview, job_description, report, resume, speech
 from app.config import get_settings
 from app.db.database import init_db
 from app.utils.logger import get_logger
@@ -39,7 +39,7 @@ def create_app() -> FastAPI:
         allow_headers=["*"],
     )
 
-    app.include_router(health.router, prefix=settings.API_V1_PREFIX)
+    
     app.include_router(resume.router, prefix=settings.API_V1_PREFIX)
     app.include_router(job_description.router, prefix=settings.API_V1_PREFIX)
     app.include_router(interview.router, prefix=settings.API_V1_PREFIX)
