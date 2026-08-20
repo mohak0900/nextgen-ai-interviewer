@@ -15,7 +15,7 @@ class Settings(BaseSettings):
 
     LLM_PROVIDER: Literal["groq", "openai"] = "groq"
     GROQ_API_KEY: str = ""
-    GROQ_MODEL: str = "llama-3.3-70b-versatile"
+    GROQ_MODEL: str = "llama-3.3-70b-versatile" #GPT OSS 120B
     OPENAI_API_KEY: str = ""
     OPENAI_MODEL: str = "gpt-4o-mini"
     LLM_TEMPERATURE: float = 0.3
